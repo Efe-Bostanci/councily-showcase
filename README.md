@@ -1,4 +1,4 @@
-# councily.app
+# Councily.app
 
 > **Multi-agent AI council platform** assemble a panel of AI personas with distinct expertise and let them debate, challenge, and synthesize answers to your questions.
 
